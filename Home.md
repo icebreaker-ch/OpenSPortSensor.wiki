@@ -7,4 +7,5 @@ The main goals for this project were:
 - Support Hardware- and Software-Serial interfaces
 - Supply a set of standard sensors for e.g. voltage and current measurement
 
-[[Hardware requirements]]
+[[Supported Boards]]
+[[Software- vs. Hardware-Serial]]

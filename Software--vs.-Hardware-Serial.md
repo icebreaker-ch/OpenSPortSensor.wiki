@@ -5,7 +5,7 @@ between the *Arduino* RX/TX pins and the Receivers S-Port and combine the RX/TX 
 For this purpose, I recommend the RS-232 Inverter by Bernd Feiler described here:
 [RS-232 Inverter by Bernd Feiler](https://discuss.ardupilot.org/uploads/short-url/sCX6JsKOJ3IDqZxHaSJgylAd1YR.pdf)
 
-Here the Inverter, I built for myself from the above description:
+Here the Inverter, I built for myself using the above description:
 
 <img src="https://github.com/icebreaker-ch/OpenSPortSensor/blob/main/images/RS232-Inverter.jpg" width="300" />
 

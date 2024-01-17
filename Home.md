@@ -13,4 +13,6 @@ The main goals for this project were:
 
 [[SPort Protocol]]
 
+[[Configuration]]
+
 [[Write your own Sensor]]

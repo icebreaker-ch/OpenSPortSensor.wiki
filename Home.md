@@ -9,6 +9,8 @@ The main goals for this project were:
 
 [[Supported Boards]]
 
+[[Sensors currently implemented]]
+
 [[Software- vs. Hardware-Serial]]
 
 [[SPort Protocol]]

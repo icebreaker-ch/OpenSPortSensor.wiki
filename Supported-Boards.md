@@ -25,7 +25,7 @@ Here my recommendations for pin assignment for the boards I tested:
 
 Please refer to the Pinout-Diagrams for your specific board.
 ## Where is the ESP32 support?
-* The differences between the EPS32 and the Atmel Atmega processors are too big. To really have a support for such different CPU architectures, I had to insert a lot of conditional compiling statements (`#ifdef`) into the code, which I don't want to do.
+* The differences between the EPS32 and the Atmel Atmega processors are too big. To really have a support for such different CPU architectures, I would have to insert a lot of conditional compiling statements (`#ifdef`) into the code, which I don't want to do.
 * The ESP32 boards have a 3.3V logic, so you have to put a level converter, at least between the RC Receiver (5V or more) and the ESP32
 * Software Serial is not easy supported (you need an external Library for doing that). To connect them to a Receiver (3 Pins and inverted logic), you need the described RS232 Inverter.
 * The ESP32 board is quite bigger than the Atmel boards, if you have little space in your model.

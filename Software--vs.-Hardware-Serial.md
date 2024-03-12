@@ -22,9 +22,10 @@ Here the Inverters, I built for myself using the above description:
 </table>
 
 ### Differences between Hardware- and Software-Serial
-| Hardware Serial               | Software Serial                       |
-| -                             | -                                     |
-| Duplex communication          | Simplex communication                 |
-| RX and TX on 2 different pins | RX and TX can use the same pin number |
-| RS-232 Inverter required      | Inverting can be handled by software  |
-| CPU load low                  | CPU load higher                       |
+| Hardware Serial                       | Software Serial                       |
+| -                                     | -                                     |
+| Duplex communication                  | Simplex communication                 |
+| RX and TX on 2 different pins         | RX and TX can use the same pin number |
+| RS-232 Inverter required              | Inverting can be handled by software  |
+| CPU load low                          | CPU load higher                       |
+| RX/TX used for Receiver Communication | RX/TX available for GPS Communication |

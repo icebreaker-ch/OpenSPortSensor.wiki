@@ -5,9 +5,21 @@ between the *Arduino* RX/TX pins and the Receivers S-Port and combine the RX/TX 
 For this purpose, I recommend the RS-232 Inverter by Bernd Feiler described here:
 [RS-232 Inverter by Bernd Feiler](https://discuss.ardupilot.org/uploads/short-url/sCX6JsKOJ3IDqZxHaSJgylAd1YR.pdf)
 
-Here the Inverter, I built for myself using the above description:
-
-<img src="https://github.com/icebreaker-ch/OpenSPortSensor/blob/main/images/RS232-Inverter.jpg" width="300" />
+Here the Inverters, I built for myself using the above description:
+<table>
+<tr>
+<td>Transistor-Inverter</td>
+<td>Inverter with 74HC00 Integrated circuit</td>
+<tr>
+<tr>
+<td><img src="https://github.com/icebreaker-ch/OpenSPortSensor/blob/main/images/RS232-Inverter.jpg" width="400" /></td>
+<td><img src="https://github.com/icebreaker-ch/OpenSPortSensor/blob/main/images/Inverter-74HC00.jpg" width="400" /></td>
+</tr>
+<tr>
+<td><img src="https://github.com/icebreaker-ch/OpenSPortSensor/blob/main/images/Signals-Transistor.jpg" width="400" /></td>
+<td><img src="https://github.com/icebreaker-ch/OpenSPortSensor/blob/main/images/Signals-74HC00.jpg" width="400" /></td>
+</tr>
+</table>
 
 ### Differences between Hardware- and Software-Serial
 | Hardware Serial               | Software Serial                       |
